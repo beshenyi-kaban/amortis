@@ -1,0 +1,7 @@
+* Sample payment transactions (decoded; production is FB LRECL=200)
+* txn_id            loan_no       recv_dt   eff_dt    amount    src type ovr p i e l f rev_of   nsf user
+PMT0000000000001    000000123456 20260520  20260520  2384.39   AC  RP   N  0 0 0 0 0  ""        ""  LBOX01
+PMT0000000000002    000000123457 20260520  20260520  1787.10   AC  RP   N  0 0 0 0 0  ""        ""  LBOX01
+PMT0000000000003    000000123458 20260520  20260520  3472.41   AC  RP   N  0 0 0 0 0  ""        ""  LBOX01
+PMT0000000000004    000000123456 20260521  20260521   500.00   WB  CP   N  0 0 0 0 0  ""        ""  WEB001
+PMT0000000000005    000000123457 20260522  20260522     0.00   AC  NS   N  0 0 0 0 0  PMT0000000000002 R01 SYS

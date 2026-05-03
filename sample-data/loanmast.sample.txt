@@ -1,0 +1,5 @@
+* Sample loan master records (decoded view; production file is COMP-3 packed)
+* loan_no       cust_no    prod  orig_amt    curr_bal     rate     term  remain  pmt       esc_pmt  next_due   day_count freq grace late_pct  late_min late_max  inv  status
+000000123456    C000012345 30A   320000.00   298142.10    0.062500 360   312     1971.84   412.55   20260601   3         M    15    0.0500    25.00    50.00     PORT A
+000000123457    C000012346 15A   180000.00   142001.55    0.054000 180   145     1462.10   325.00   20260515   3         M    15    0.0500    25.00    50.00     FNMA A
+000000123458    C000012347 5A1   500000.00   478221.66    0.057500 360   355     2839.41   633.00   20260601   A         M    15    0.0400    25.00    75.00     PORT A

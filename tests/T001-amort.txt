@@ -1,0 +1,18 @@
+* Test cases for AMORT001 schedule generator.
+* Run via TESTAMRT JCL (not included).
+*
+* T001-01  30-year fixed, 6.25%, 320,000 -> monthly P&I 1,971.84
+*          Verify schedule of 360 rows; final ending balance = 0.
+*
+* T001-02  Zero-rate special case (LM-NOTE-RATE = 0):
+*          Payment = principal / term. Expect equal principal each month.
+*
+* T001-03  Regen flag 'Y' on a partially-paid loan should recompute the
+*          payment for the remaining term/balance and produce a fresh
+*          schedule that pays down to zero by maturity.
+*
+* T001-04  Loan with LM-NEXT-DUE-DATE = 20260131 must produce valid
+*          calendar dates for every row, including February.
+*
+* T001-05  ARM (LM-PROD-CODE = '5A1'): schedule generated under the
+*          current note rate; reset behavior is out of scope here.
